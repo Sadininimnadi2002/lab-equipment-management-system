@@ -1,5 +1,5 @@
 import React from 'react';
-import { BrowserRouter } from 'react-router-dom'; // divops
+import { BrowserRouter } from 'react-router-dom'; // divops demo
 import { AuthProvider } from './context/AuthContext';
 import { DataProvider } from './context/DataContext';
 import AppRoutes from './routes/AppRoutes';
